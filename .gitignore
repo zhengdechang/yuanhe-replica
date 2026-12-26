@@ -1,0 +1,10 @@
+node_modules/
+dist/
+*.log
+original.html
+original.png
+preview.html
+login.png
+replica.png
+glass.webp
+star.png
